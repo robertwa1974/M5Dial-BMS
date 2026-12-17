@@ -30,6 +30,11 @@ BMW i3 CSC CAN protocol research by **hpeyerl**:
 
 ## Licence
 
-This project is released under the MIT Licence in keeping with the original.
-The original copyright notice and licence text from Collin Kidder's TeslaBMS
-must be preserved in any distribution or derivative work.
+This project is released under the MIT Licence; the full text is in
+[LICENSE](LICENSE). The code it builds on is MIT-licensed too, and LICENSE
+carries those copyright notices (Collin Kidder et al., Simp ECO Engineering /
+Tom de Bree, Herb Peyerl), which must be preserved in any distribution or
+derivative work.
+
+CAN frame maps taken from forum posts (such as the Pacifica DBC above) are used
+as protocol facts only; no forum files are included in this repository.
